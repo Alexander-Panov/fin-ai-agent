@@ -1,0 +1,3 @@
+[submodule "finam-mcp"]
+	path = finam-mcp
+	url = https://github.com/Alexander-Panov/finam-mcp

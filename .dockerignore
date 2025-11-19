@@ -1,0 +1,8 @@
+/.idea/
+/.venv/
+*/__pycache__/
+/mcpServers/
+
+LOCAL.md
+
+/.gitignore
